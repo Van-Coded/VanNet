@@ -1,0 +1,48 @@
+[
+    {
+        "Author":  "Van",
+        "Name":  "SyncDj",
+        "InternalName":  "SyncDj",
+        "AssemblyVersion":  "0.1.0.0",
+        "Punchline":  "Use another mod\u0027s dance with Thunderdome\u0027s stage.",
+        "Description":  "Splices another mod\u0027s dance movement with DAM//Thunderdome.exe\u0027s timeline (stage, screen, speakers, song) into a new dance16_loop.pap, and can apply it as a temporary Penumbra mod to test. /syncdj",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "LoadPriority":  0,
+        "Tags":  [
+                     "penumbra",
+                     "mods",
+                     "dance"
+                 ],
+        "RepoUrl":  "https://github.com/Van-Coded/VanNet",
+        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.0/SyncDj.zip",
+        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.0/SyncDj.zip",
+        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.0/SyncDj.zip",
+        "IsHide":  true,
+        "IsTestingExclusive":  false,
+        "LastUpdate":  1796261986
+    },
+    {
+        "Author":  "Van",
+        "Name":  "VanNet",
+        "InternalName":  "VanNet",
+        "AssemblyVersion":  "0.1.0.0",
+        "Punchline":  "Browse, download and install mods in game",
+        "Description":  "Browse XIV Mod Archive inside the game and install mods into Penumbra with one click, including zip, 7z and rar archives.\n\nBased on Aetherment by Sevii (Apache License 2.0). Not affiliated with Aetherment or XIV Mod Archive.",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "LoadPriority":  1,
+        "Tags":  [
+                     "Ui",
+                     "Modding"
+                 ],
+        "RepoUrl":  "https://github.com/Van-Coded/VanNet",
+        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.1.0/VanNet.zip",
+        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.1.0/VanNet.zip",
+        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.1.0/VanNet.zip",
+        "IsHide":  false,
+        "IsTestingExclusive":  false,
+        "LastUpdate":  1796262074,
+        "IconUrl":  "https://raw.githubusercontent.com/Van-Coded/VanNet/main/icons/VanNet.png"
+    }
+]
