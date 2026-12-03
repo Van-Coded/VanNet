@@ -1,6 +1,29 @@
 [
     {
         "Author":  "Van",
+        "Name":  "Apt Auto",
+        "InternalName":  "AptAuto",
+        "AssemblyVersion":  "0.1.0.0",
+        "Punchline":  "Check every apartment building for a vacant room.",
+        "Description":  "Opens a window (/vanapt) that uses Lifestream to visit each apartment building (every district, ward and subdivision you pick), reads the room list, and logs any vacant rooms.",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "LoadPriority":  0,
+        "Tags":  [
+                     "housing",
+                     "apartment",
+                     "lifestream"
+                 ],
+        "RepoUrl":  "https://github.com/Van-Coded/VanNet",
+        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/AptAuto-v0.1.0/AptAuto.zip",
+        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/AptAuto-v0.1.0/AptAuto.zip",
+        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/AptAuto-v0.1.0/AptAuto.zip",
+        "IsHide":  true,
+        "IsTestingExclusive":  false,
+        "LastUpdate":  1796293904
+    },
+    {
+        "Author":  "Van",
         "Name":  "Blackjack Table",
         "InternalName":  "BlackjackTable",
         "AssemblyVersion":  "0.1.0.0",
