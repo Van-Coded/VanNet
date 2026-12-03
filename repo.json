@@ -1,6 +1,29 @@
 [
     {
         "Author":  "Van",
+        "Name":  "Blackjack Table",
+        "InternalName":  "BlackjackTable",
+        "AssemblyVersion":  "0.1.0.0",
+        "Punchline":  "See the blackjack table as a player.",
+        "Description":  "Reads the dealer\u0027s chat messages and draws each hand as cards with running totals.",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "LoadPriority":  0,
+        "Tags":  [
+                     "blackjack",
+                     "casino",
+                     "chat"
+                 ],
+        "RepoUrl":  "https://github.com/Van-Coded/VanNet",
+        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/BlackjackTable-v0.1.0/BlackjackTable.zip",
+        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/BlackjackTable-v0.1.0/BlackjackTable.zip",
+        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/BlackjackTable-v0.1.0/BlackjackTable.zip",
+        "IsHide":  true,
+        "IsTestingExclusive":  false,
+        "LastUpdate":  1796281508
+    },
+    {
+        "Author":  "Van",
         "Name":  "SyncDj",
         "InternalName":  "SyncDj",
         "AssemblyVersion":  "0.1.0.0",
