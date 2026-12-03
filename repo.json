@@ -72,7 +72,7 @@
         "Author":  "Van",
         "Name":  "VanNet",
         "InternalName":  "VanNet",
-        "AssemblyVersion":  "0.2.1.0",
+        "AssemblyVersion":  "0.2.2.0",
         "Punchline":  "Browse, download and install mods in game",
         "Description":  "Browse XIV Mod Archive and install van plugins and more prob idk",
         "ApplicableVersion":  "any",
@@ -83,12 +83,12 @@
                      "Modding"
                  ],
         "RepoUrl":  "https://github.com/Van-Coded/VanNet",
-        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.2.1/VanNet.zip",
-        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.2.1/VanNet.zip",
-        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.2.1/VanNet.zip",
+        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.2.2/VanNet.zip",
+        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.2.2/VanNet.zip",
+        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/VanNet-v0.2.2/VanNet.zip",
         "IsHide":  false,
         "IsTestingExclusive":  false,
-        "LastUpdate":  1796290936,
+        "LastUpdate":  1796294295,
         "IconUrl":  "https://raw.githubusercontent.com/Van-Coded/VanNet/main/icons/VanNet.png"
     }
 ]
