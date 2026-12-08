@@ -47,6 +47,28 @@
     },
     {
         "Author":  "Van",
+        "Name":  "LendAHand",
+        "InternalName":  "LendAHand",
+        "AssemblyVersion":  "0.1.0.0",
+        "Punchline":  "Move a partner\u0027s Simple Heels temp offset through Player Sync.",
+        "Description":  "Test: sends a move as a Simple Heels tag on your own character; the partner\u0027s copy applies it with /heels temp.",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "LoadPriority":  0,
+        "Tags":  [
+                     "heels",
+                     "sync"
+                 ],
+        "RepoUrl":  "https://github.com/Van-Coded/VanNet",
+        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/LendAHand-v0.1.0/LendAHand.zip",
+        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/LendAHand-v0.1.0/LendAHand.zip",
+        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/LendAHand-v0.1.0/LendAHand.zip",
+        "IsHide":  true,
+        "IsTestingExclusive":  false,
+        "LastUpdate":  1796764335
+    },
+    {
+        "Author":  "Van",
         "Name":  "SyncDj",
         "InternalName":  "SyncDj",
         "AssemblyVersion":  "0.1.0.0",
