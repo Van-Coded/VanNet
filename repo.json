@@ -23,6 +23,33 @@
         "LastUpdate":  1796293904
     },
     {
+        "Author":  "Van, based on ProximitySync by Kupli",
+        "Name":  "AreaSync",
+        "InternalName":  "AreaSync",
+        "AssemblyVersion":  "0.1.0.0",
+        "Punchline":  "Draw zones: paired people inside stay synced, everyone outside goes vanilla.",
+        "Description":  "Draw sync zones by walking to each corner (/azones). Paired people inside a zone keep their mods; everyone outside is unloaded on your screen to save some of that sweet sweet VRAM. A radius around you can be used on maps without a zone. Useful when your VRAM is overrun by all the modbeasts around you ;)\n\nBased on ProximitySync by Kupli (AGPL-3.0): https://github.com/KupliXIV/ProximitySync",
+        "ApplicableVersion":  "any",
+        "DalamudApiLevel":  15,
+        "LoadPriority":  0,
+        "Tags":  [
+                     "vram",
+                     "performance",
+                     "mare",
+                     "lightless",
+                     "playersync",
+                     "proximity",
+                     "zones"
+                 ],
+        "RepoUrl":  "https://github.com/Van-Coded/VanNet",
+        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/AreaSync-v0.1.0/AreaSync.zip",
+        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/AreaSync-v0.1.0/AreaSync.zip",
+        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/AreaSync-v0.1.0/AreaSync.zip",
+        "IsHide":  true,
+        "IsTestingExclusive":  false,
+        "LastUpdate":  1796785273
+    },
+    {
         "Author":  "Van",
         "Name":  "Blackjack Table",
         "InternalName":  "BlackjackTable",
