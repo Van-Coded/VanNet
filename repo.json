@@ -98,7 +98,7 @@
         "Author":  "Van",
         "Name":  "SyncDj",
         "InternalName":  "SyncDj",
-        "AssemblyVersion":  "0.1.0.0",
+        "AssemblyVersion":  "0.1.1.0",
         "Punchline":  "Use another mod\u0027s dance with Thunderdome\u0027s stage.",
         "Description":  "playlist dj mod",
         "ApplicableVersion":  "any",
@@ -110,12 +110,12 @@
                      "dance"
                  ],
         "RepoUrl":  "https://github.com/Van-Coded/VanNet",
-        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.0/SyncDj.zip",
-        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.0/SyncDj.zip",
-        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.0/SyncDj.zip",
+        "DownloadLinkInstall":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.1/SyncDj.zip",
+        "DownloadLinkUpdate":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.1/SyncDj.zip",
+        "DownloadLinkTesting":  "https://github.com/Van-Coded/VanNet/releases/download/SyncDj-v0.1.1/SyncDj.zip",
         "IsHide":  true,
         "IsTestingExclusive":  false,
-        "LastUpdate":  1796261986
+        "LastUpdate":  1797228379
     },
     {
         "Author":  "Van",
